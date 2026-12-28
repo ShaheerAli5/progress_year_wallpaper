@@ -1,16 +1,51 @@
-# progress_year_wallpaper
+# Year Progress Wallpaper
 
-A new Flutter project.
+A Flutter utility that visualizes progress through the calendar year and provides an Android wallpaper workflow.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Year-progress visualization and themed wallpaper preview
+- Theme and dot-shape preferences
+- Screenshot generation and Android wallpaper updates
+- Daily wallpaper-update service
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart · screenshot · wallpaper_manager_flutter · android_alarm_manager_plus · SharedPreferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `>=3.0.0 <4.0.0`).
+- A supported device/emulator and the required platform development tools.
+- Test wallpaper setting and background scheduling on an Android device that supports the required permissions. Other generated platform folders do not establish wallpaper support.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/progress_year_wallpaper.git
+cd progress_year_wallpaper
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/screens/`](lib/screens/)
+- [`lib/services/wallpaper_service.dart`](lib/services/wallpaper_service.dart)
+- [`lib/services/settings_service.dart`](lib/services/settings_service.dart)
+- [`lib/widgets/final_wallpaper_ui.dart`](lib/widgets/final_wallpaper_ui.dart)
+
+## Project status
+
+The repository contains the source code and application scaffold. Validate configuration, target-device behavior and any external services before deployment.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
